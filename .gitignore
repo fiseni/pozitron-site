@@ -1,0 +1,18 @@
+# Everything committed here is served publicly by GitHub Pages,
+# so keep local tooling and OS files out of the repo.
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors and local tools
+.vscode/
+.idea/
+.vs/
+.claude/
+
+# Logs and leftovers from the old PHP hosting
+*.log
+error_log
+*.php
